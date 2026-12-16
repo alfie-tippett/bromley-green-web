@@ -17,6 +17,7 @@ body {
 
 .bromley_green_logo img {
     display: block;
+    width: 100px;
     width: clamp(64px, 10vw, 100px);
     aspect-ratio: 1;
     height: auto;
@@ -131,6 +132,7 @@ Show the link that contains should open and close the topnav (.icon) */
     }
 
     .bromley_green_logo img {
+        width: 76px;
         width: clamp(56px, 18vw, 76px);
     }
 
