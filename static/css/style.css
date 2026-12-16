@@ -5,26 +5,34 @@ body {
 
 
 .topnav {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
     width: 100%;
 }
 
 .bromley_green_nav {
-    margin-right: auto;
     padding-left: 10px;
 }
 
+.bromley_green_logo img {
+    display: block;
+    width: clamp(64px, 10vw, 100px);
+    aspect-ratio: 1;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
 .bromley_green_location {
-    margin-left: auto;
     padding-right: 10px;
+    text-align: right;
 }
 
 .topnav_links {
     display: flex;
     background-color: #333;
-    flex-basis: 100%;
+    grid-column: 1 / -1;
     overflow: hidden;
     width: 100%;
 }
@@ -58,6 +66,15 @@ body {
 Show the link that contains should open and close the topnav (.icon) */
 
 @media screen and (max-width: 900px) {
+    .bromley_green_nav {
+        padding-left: 5px;
+        font-size: 8px;
+    }
+    .bromley_green_location {
+        padding-right: 5px;
+        font-size: 8px;
+    }
+
     .topnav_links a:not(:first-child) {display: none;}
     .topnav_links a.icon {
         display: block;
@@ -78,5 +95,64 @@ Show the link that contains should open and close the topnav (.icon) */
     .topnav_links.responsive a {
         display: block;
         text-align: left;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .topnav {
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        column-gap: clamp(4px, 3vw, 12px);
+    }
+
+    .bromley_green_nav {
+        grid-column: 1;
+        grid-row: 1;
+        padding: 0 0 0 5px;
+        font-size: clamp(6px, 1.8vw, 7px);
+        text-align: right;
+    }
+
+    .bromley_green_nav h1 {
+        margin: 0;
+        font-size: clamp(12px, 4vw, 16px);
+        line-height: 1.1;
+    }
+
+    .bromley_green_nav p {
+        margin: 2px 0 0;
+        line-height: 1.1;
+    }
+
+    .bromley_green_logo {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: center;
+        align-self: center;
+    }
+
+    .bromley_green_logo img {
+        width: clamp(56px, 18vw, 76px);
+    }
+
+    .bromley_green_location {
+        grid-column: 3;
+        grid-row: 1;
+        padding: 0 5px 0 0;
+        text-align: left;
+        font-size: clamp(6px, 1.8vw, 7px);
+    }
+
+    .bromley_green_location h3 {
+        margin: 0;
+        line-height: 1.1;
+    }
+
+    .bromley_green_location p {
+        margin: 2px 0 0;
+        line-height: 1.1;
+    }
+
+    .topnav_links {
+        grid-row: 2;
     }
 }
