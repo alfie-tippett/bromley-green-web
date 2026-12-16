@@ -158,3 +158,163 @@ Show the link that contains should open and close the topnav (.icon) */
         grid-row: 2;
     }
 }
+
+/* Index page specific styles */
+.hello_box {
+    color: white;
+    text-align: left;
+    padding: 20px;
+    background-color: #04AA6D;
+    margin-left: 2.5%;
+    margin-right: 2.5%;
+    max-width: 95%;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    color: black;
+    text-align: left;
+    width: 90%;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.help_heading {
+    width: 90%;
+    max-width: 1250px;
+    margin: 20px auto;
+}
+
+.bromley_green_hall {
+    color: black;
+    text-align: left;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.bromley_green_hall_info {
+    background-color: #333;
+    color: white;
+}
+
+.bromley_green_hall_info h3 {
+    margin-top: 0;
+    padding-top: 4px;
+    margin-bottom: 4px;
+    margin-left: 12px;
+}
+
+.bromley_green_hall_info h6 {
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 12px;
+    padding-bottom: 12px;
+}
+
+.bromley_green_hall_links {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ccc;
+}
+
+.bromley_green_hall_links a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 14px;
+    border-bottom: 1px solid #ccc;
+    color: #333;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.bromley_green_hall_links a:last-child {
+    border-bottom: 0;
+}
+
+.bromley_green_hall_links a::after {
+    content: "↪";
+    margin-left: 12px;
+}
+
+.bromley_green_hall_links a:hover,
+.bromley_green_hall_links a:focus-visible {
+    background-color: #f2f2f2;
+    color: #04AA6D;
+}
+
+.bromley_green_hall_links a:focus-visible {
+    outline: 2px solid #04AA6D;
+    outline-offset: -2px;
+}
+
+
+.bromley_green_community {
+    color: black;
+    text-align: left;
+    max-width: 100%;
+}
+
+.bromley_green_community_info {
+    background-color: #333;
+    color: white;
+}
+
+@media screen and (max-width: 600px) {
+    .content {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.bromley_green_community_info h3 {
+    margin-top: 0;
+    padding-top: 4px;
+    margin-bottom: 4px;
+    margin-left: 12px;
+}
+
+.bromley_green_community_info h6 {
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 12px;
+    padding-bottom: 12px;
+}
+
+.bromley_green_community_links {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ccc;
+}
+
+.bromley_green_community_links a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 14px;
+    border-bottom: 1px solid #ccc;
+    color: #333;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.bromley_green_community_links a:last-child {
+    border-bottom: 0;
+}
+
+.bromley_green_community_links a::after {
+    content: "↪";
+    margin-left: 12px;
+}
+
+.bromley_green_community_links a:hover,
+.bromley_green_community_links a:focus-visible {
+    background-color: #f2f2f2;
+    color: #04AA6D;
+}
+
+.bromley_green_community_links a:focus-visible {
+    outline: 2px solid #04AA6D;
+    outline-offset: -2px;
+}
