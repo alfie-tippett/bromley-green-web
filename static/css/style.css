@@ -18,10 +18,9 @@ body {
 .bromley_green_logo img {
     display: block;
     width: 100px;
-    width: clamp(64px, 10vw, 100px);
+    width: clamp(64px, 10vw, 110px);
     aspect-ratio: 1;
     height: auto;
-    border-radius: 50%;
     object-fit: cover;
 }
 
@@ -179,6 +178,45 @@ Show the link that contains should open and close the topnav (.icon) */
     width: 90%;
     max-width: 1250px;
     margin: 0 auto;
+}
+
+.hall_contact_details {
+    align-self: start;
+}
+
+.hall_address {
+    border: 1px solid #ccc;
+    background-color: #f2f2f2;
+    padding: 16px;
+}
+
+.hall_address_actions {
+    display: grid;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.hall_address_actions a {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #038d5a;
+    background-color: #04AA6D;
+    color: white;
+    text-decoration: none;
+}
+
+.hall_address_actions a::after {
+    content: "↪";
+    margin-left: 12px;
+}
+
+.hall_address_actions a:hover,
+.hall_address_actions a:focus-visible {
+    background-color: #038d5a;
 }
 
 .help_heading {
